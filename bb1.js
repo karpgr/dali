@@ -8,7 +8,7 @@ const IMAGE_SRCS = [
 
   "https://raw.githack.com/karpgr/dali/070b77de6de21e30cb4c9fa170950d7d0633d86a/untitled-desert-landscape.jpg!PinterestSmall.jpg",
 
-  "https://github.com/karpgr/dali/blob/070b77de6de21e30cb4c9fa170950d7d0633d86a/untitled-landscape-near-madrid.jpg!PinterestSmall.jpg",
+  "https://raw.githack.com/karpgr/dali/a57f1bcc889273ae1b4f6e1f0022f42a6c16a99e/untitled-landscape-near-madrid.jpg!PinterestSmall.jpg",
 
   "https://raw.githack.com/karpgr/dali/070b77de6de21e30cb4c9fa170950d7d0633d86a/vilabertrin-church-tower-1919.jpg!PinterestSmall.jpg"
 
