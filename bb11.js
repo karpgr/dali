@@ -16,16 +16,16 @@ const IMAGE_SRCS = [
 const IMAGE_ASPECTS = [1, 1, 1, 1, 1, 1];
 const FACE_NAMES = [
 
-  "LUNCH",
+  "Plant transformation",
 
-  "A MASKED BALL",
+  "Apparition of My Cousin Carolinetta on the Beach at Rosas",
 
-  "THE SUBWAY",
+  "Erotic Beach",
 
-  "GOVERNMENT BUREAU",
+  "Untitled (Desert Landscape)",
 
-  "THE WAITING ROOM",
+  "Untitled Landscape Near, Madrid",
 
-  "LANDSCAPE WITH FIGURES"
+  "Vilabertrin Church Tower"
 
 ];

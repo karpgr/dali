@@ -94,13 +94,14 @@
 
   body {
 
-    font-family: var(--font-mono);
+     font-family: var(--font-mono);
+  overflow-x: hidden;
+  transition: background 0.3s ease, color 0.3s ease;
 
-    overflow-x: hidden;
-
-    transition: background 0.3s ease, color 0.3s ease;
-
-    background: url('https://raw.githack.com/karpgr/dali/070b77de6de21e30cb4c9fa170950d7d0633d86a/landscape-1.jpg');
+  background: url('https://raw.githack.com/karpgr/dali/070b77de6de21e30cb4c9fa170950d7d0633d86a/landscape-1.jpg')
+              center / cover no-repeat fixed;
+  min-height: 100vh;
+  background-size: cover;
 
   }
 
